@@ -1,0 +1,20 @@
+{
+  "name": "semantic-cache-mini",
+  "version": "1.0.0",
+  "description": "Cache semantico minimo para LLM: casa perguntas por significado, com limiar calibrado, filtro de cacheabilidade, TTL e metricas.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/demo.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "llm",
+    "semantic-cache",
+    "embedding",
+    "cosine-similarity",
+    "cost-optimization"
+  ],
+  "author": "Joao Victor Souza",
+  "license": "MIT"
+}
